@@ -1,0 +1,16 @@
+{
+  "LUNARISMOD-LUNARIS_MOD.title": "Lunaris",
+  "LUNARISMOD-LUNARIS_MOD.titleObject": "Lunaris",
+  "LUNARISMOD-LUNARIS_MOD.description": "A mysterious traveler blessed by moonlight.",
+  "LUNARISMOD-LUNARIS_MOD.pronounObject": "her",
+  "LUNARISMOD-LUNARIS_MOD.possessiveAdjective": "her",
+  "LUNARISMOD-LUNARIS_MOD.pronounPossessive": "hers",
+  "LUNARISMOD-LUNARIS_MOD.pronounSubject": "she",
+  "LUNARISMOD-LUNARIS_MOD.goldMonologue": "The moonlight glimmers on the gold.",
+  "LUNARISMOD-LUNARIS_MOD.eventDeathPrevention": "The moon protects Lunaris from death.",
+  "LUNARISMOD-LUNARIS_MOD.aromaPrinciple": "A cold lunar aura surrounds her.",
+  "LUNARISMOD-LUNARIS_MOD.cardsModifierTitle": "Moonlit",
+  "LUNARISMOD-LUNARIS_MOD.cardsModifierDescription": "Empowered by lunar energy.",
+  "LUNARISMOD-LUNARIS_MOD.banter.alive.endTurnPing": "The moon is watching...",
+  "LUNARISMOD-LUNARIS_MOD.banter.dead.endTurnPing": "Even the moon fades..."
+}
