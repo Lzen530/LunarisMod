@@ -1,3 +1,5 @@
 {
-  
+  "LUNARISMOD-MOON_PHASE_POWER.title": "Moon Phase",
+  "LUNARISMOD-MOON_PHASE_POWER.description": "Current moon phase: {Amount}.",
+  "LUNARISMOD-MOON_PHASE_POWER.smartDescription": "Current moon phase: {Amount}."
 }
