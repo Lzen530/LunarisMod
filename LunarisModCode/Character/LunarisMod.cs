@@ -1,6 +1,8 @@
 ﻿using BaseLib.Abstracts;
 using LunarisMod.LunarisModCode.Extensions;
 using Godot;
+using LunarisMod.LunarisModCode.Cards;
+using LunarisMod.LunarisModCode.Relics;
 using MegaCrit.Sts2.Core.Entities.Characters;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
@@ -29,12 +31,12 @@ public class LunarisMod : PlaceholderCharacterModel
         ModelDb.Card<DefendIronclad>(),
         ModelDb.Card<DefendIronclad>(),
         ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>()
+        ModelDb.Card<PhaseShift>()
     ];
 
     public override IReadOnlyList<RelicModel> StartingRelics =>
     [
-        ModelDb.Relic<BurningBlood>()
+        ModelDb.Relic<MoonlightRelic>()
     ];
 
     public override CardPoolModel CardPool => ModelDb.CardPool<LunarisModCardPool>();

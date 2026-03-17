@@ -1,5 +1,8 @@
 {
-  "LUNARISMOD-MOON_PHASE_POWER.title": "Moon Phase",
-  "LUNARISMOD-MOON_PHASE_POWER.description": "Current moon phase: {Amount}.",
-  "LUNARISMOD-MOON_PHASE_POWER.smartDescription": "Current moon phase: {Amount}."
+  "LUNARISMOD-MOON_PHASE_POWER.title": "달의 위상",
+  "LUNARISMOD-MOON_PHASE_POWER.title.crescent": "초승달",
+  "LUNARISMOD-MOON_PHASE_POWER.title.half": "반달",
+  "LUNARISMOD-MOON_PHASE_POWER.title.full": "보름달",
+  "LUNARISMOD-MOON_PHASE_POWER.description": "현재 달의 위상.",
+  "LUNARISMOD-MOON_PHASE_POWER.smartDescription": "현재 달의 위상."
 }

@@ -1,3 +1,8 @@
 {
-  
+  "LUNARISMOD-MOONLIGHT_RELIC.title": "달빛 성물",
+  "LUNARISMOD-MOONLIGHT_RELIC.description": "전투 시작 시 초승달로 설정.\n위상 전환 시 드로우 1, 민첩 1.\n위상 전환을 하지 않았다면 다음 턴 시작 시 에너지 1, 힘 1.",
+  "LUNARISMOD-MOONLIGHT_RELIC.flavor": "달빛이 스며든 성물.",
+  "LUNARISMOD-MOONLIGHT_RELIC_UPGRADED.title": "달빛 성물+",
+  "LUNARISMOD-MOONLIGHT_RELIC_UPGRADED.description": "전투 시작 시 초승달로 설정.\n위상 전환 시 드로우 3, 민첩 2.\n위상 전환을 하지 않았다면 다음 턴 시작 시 에너지 2, 힘 2.",
+  "LUNARISMOD-MOONLIGHT_RELIC_UPGRADED.flavor": "달빛이 더욱 강하게 스며든 성물."
 }

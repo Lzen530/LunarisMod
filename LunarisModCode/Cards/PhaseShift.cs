@@ -14,23 +14,24 @@ public sealed class PhaseShift : LunarisModCard
 {
     public PhaseShift() : base(1, CardType.Skill, CardRarity.Basic, TargetType.Self) { }
 
+    public override IEnumerable<CardKeyword> CanonicalKeywords
+    {
+        get => new[] { CardKeyword.Retain };
+    }
+
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        // 현재 위상 가져오기 (없으면 초승달 = 1로 시작)
         int current = base.Owner.Creature.GetPowerAmount<MoonPhasePower>();
         if (current == 0) current = 1;
 
-        // 1→2→3→1 순환
         int next = (current % 3) + 1;
 
-        // 기존 위상 제거
         if (base.Owner.Creature.HasPower<MoonPhasePower>())
         {
             var existing = base.Owner.Creature.GetPower<MoonPhasePower>();
             await PowerCmd.Remove(existing);
         }
 
-        // 새 위상 적용
         await PowerCmd.Apply<MoonPhasePower>(base.Owner.Creature, next, base.Owner.Creature, this, false);
     }
 

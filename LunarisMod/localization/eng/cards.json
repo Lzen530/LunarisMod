@@ -1,4 +1,4 @@
 {
-  "LUNARISMOD-PHASE_SHIFT.title": "Phase Shift",
-  "LUNARISMOD-PHASE_SHIFT.description": "Change the moon phase. Crescent -> Half -> Full -> Crescent."
+  "LUNARISMOD-PHASE_SHIFT.title": "위상 전환",
+  "LUNARISMOD-PHASE_SHIFT.description": "달의 위상을 전환합니다.\n턴이 시작되면 어디에 있든 위상 전환을 손으로 가져옵니다.\n초승달 -> 반달 -> 보름달 -> 초승달."
 }
