@@ -4,5 +4,8 @@
   "LUNARISMOD-MOON_PHASE_POWER.title.half": "반달",
   "LUNARISMOD-MOON_PHASE_POWER.title.full": "보름달",
   "LUNARISMOD-MOON_PHASE_POWER.description": "현재 달의 위상.",
-  "LUNARISMOD-MOON_PHASE_POWER.smartDescription": "현재 달의 위상."
+  "LUNARISMOD-MOON_PHASE_POWER.smartDescription": "현재 달의 위상.",
+  "LUNARISMOD-MOON_CYCLE_POWER.title": "달의 순환",
+  "LUNARISMOD-MOON_CYCLE_POWER.description": "턴마다 초승달/반달/보름달 모드에서 각각 카드를 사용하면 에너지 3 회복.",
+  "LUNARISMOD-MOON_CYCLE_POWER.smartDescription": "턴마다 초승달/반달/보름달 모드에서 각각 카드를 사용하면 에너지 3 회복."
 }

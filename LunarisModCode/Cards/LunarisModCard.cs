@@ -3,6 +3,7 @@ using BaseLib.Extensions;
 using BaseLib.Utils;
 using LunarisMod.LunarisModCode.Character;
 using LunarisMod.LunarisModCode.Extensions;
+using LunarisMod.LunarisModCode.Powers;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Models;
 
@@ -24,4 +25,10 @@ public abstract class LunarisModCard(int cost, CardType type, CardRarity rarity,
     //Uses card_portraits/card_name.png as image path. These should be smaller images.
     public override string PortraitPath => CardModel.MissingPortraitPath;//$"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".CardImagePath();
     public override string BetaPortraitPath => CardModel.MissingPortraitPath;//$"beta/{Id.Entry.ToLowerInvariant()}.png".CardImagePath();
+    
+    // 현재 위상 가져오기
+    protected int CurrentPhase => Owner.Creature.GetPowerAmount<MoonPhasePower>();
+    protected bool IsCrescent => CurrentPhase == 1;
+    protected bool IsHalf => CurrentPhase == 2;
+    protected bool IsFull => CurrentPhase == 3;
 }
