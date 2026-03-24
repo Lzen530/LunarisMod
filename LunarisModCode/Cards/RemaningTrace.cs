@@ -1,4 +1,4 @@
-﻿using LunarisMod.LunarisModCode.Cards;
+using LunarisMod.LunarisModCode.Cards;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
@@ -13,7 +13,7 @@ namespace LunarisMod.LunarisModCode.Cards;
 
 public sealed class RemainingTrace : LunarisModCard
 {
-    public RemainingTrace() : base(2, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy) { }
+    public RemainingTrace() : base(2, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy) { }
 
     public override IEnumerable<CardKeyword> CanonicalKeywords
     {

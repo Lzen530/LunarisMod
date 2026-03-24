@@ -1,4 +1,4 @@
-﻿using LunarisMod.LunarisModCode.Cards;
+using LunarisMod.LunarisModCode.Cards;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
@@ -20,7 +20,7 @@ public sealed class SpreadingLight : LunarisModCard
         new DamageVar("Crescent", 5m, ValueProp.Move),
         new DamageVar("Half", 6m, ValueProp.Move),
         new DamageVar("Full", 2m, ValueProp.Move),
-        new DamageVar("FullCount", 3m, ValueProp.Move)
+        new CardsVar("FullCount", 3)
     };
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
@@ -41,7 +41,7 @@ public sealed class SpreadingLight : LunarisModCard
         else if (IsFull)
         {
             foreach (var enemy in base.Owner.Creature.CombatState.Enemies)
-                for (int i = 0; i < (int)base.DynamicVars["FullCount"].BaseValue; i++)
+                for (int i = 0; i < base.DynamicVars["FullCount"].IntValue; i++)
                     await DamageCmd.Attack(base.DynamicVars["Full"].BaseValue).FromCard(this).Targeting(enemy).Execute(choiceContext);
         }
     }

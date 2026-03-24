@@ -1,11 +1,10 @@
-﻿using BaseLib.Abstracts;
+using BaseLib.Abstracts;
 using LunarisMod.LunarisModCode.Extensions;
 using Godot;
 using LunarisMod.LunarisModCode.Cards;
 using LunarisMod.LunarisModCode.Relics;
 using MegaCrit.Sts2.Core.Entities.Characters;
 using MegaCrit.Sts2.Core.Models;
-using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.Models.Relics;
 
 namespace LunarisMod.LunarisModCode.Character;
@@ -22,15 +21,15 @@ public class LunarisMod : PlaceholderCharacterModel
 
     public override IEnumerable<CardModel> StartingDeck =>
     [
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
+        ModelDb.Card<LunarStrike>(),
+        ModelDb.Card<LunarStrike>(),
+        ModelDb.Card<LunarStrike>(),
+        ModelDb.Card<LunarStrike>(),
+        ModelDb.Card<LunarStrike>(),
+        ModelDb.Card<LunarDefend>(),
+        ModelDb.Card<LunarDefend>(),
+        ModelDb.Card<LunarDefend>(),
+        ModelDb.Card<LunarDefend>(),
         ModelDb.Card<PhaseShift>()
     ];
 

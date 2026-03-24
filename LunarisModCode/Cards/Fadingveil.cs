@@ -1,4 +1,4 @@
-﻿using LunarisMod.LunarisModCode.Cards;
+using LunarisMod.LunarisModCode.Cards;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
@@ -12,7 +12,7 @@ namespace LunarisMod.LunarisModCode.Cards;
 
 public sealed class FadingVeil : LunarisModCard
 {
-    public FadingVeil() : base(2, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy) { }
+    public FadingVeil() : base(2, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy) { }
 
     protected override bool IsPlayable => !IsCrescent;
 

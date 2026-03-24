@@ -1,4 +1,4 @@
-﻿using LunarisMod.LunarisModCode.Cards;
+using LunarisMod.LunarisModCode.Cards;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
@@ -13,7 +13,7 @@ namespace LunarisMod.LunarisModCode.Cards;
 
 public sealed class FullNight : LunarisModCard
 {
-    public FullNight() : base(3, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy) { }
+    public FullNight() : base(3, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy) { }
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new DynamicVar[]
     {
