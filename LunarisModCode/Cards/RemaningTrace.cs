@@ -1,4 +1,3 @@
-using LunarisMod.LunarisModCode.Cards;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
@@ -15,24 +14,21 @@ public sealed class RemainingTrace : LunarisModCard
 {
     public RemainingTrace() : base(2, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy) { }
 
-    public override IEnumerable<CardKeyword> CanonicalKeywords
-    {
-        get => new[] { CardKeyword.Exhaust };
-    }
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
 
     protected override bool IsPlayable => IsFull;
 
-    protected override IEnumerable<DynamicVar> CanonicalVars => new DynamicVar[]
-    {
-        new DamageVar("Full", 6m, ValueProp.Move)
-    };
+    protected override IEnumerable<DynamicVar> CanonicalVars =>
+    [
+        new DamageVar("Damage", 6m, ValueProp.Move)
+    ];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         await CreatureCmd.TriggerAnim(base.Owner.Creature, "Attack", base.Owner.Character.AttackAnimDelay);
 
         for (int i = 0; i < 2; i++)
-            await DamageCmd.Attack(base.DynamicVars["Full"].BaseValue).FromCard(this).Targeting(cardPlay.Target).Execute(choiceContext);
+            await DamageCmd.Attack(base.DynamicVars["Damage"].BaseValue).FromCard(this).Targeting(cardPlay.Target).Execute(choiceContext);
     }
 
     public override async Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, Player player)
@@ -44,8 +40,5 @@ public sealed class RemainingTrace : LunarisModCard
             await CardCmd.AutoPlay(choiceContext, this, null);
     }
 
-    protected override void OnUpgrade()
-    {
-        base.EnergyCost.UpgradeBy(-1);
-    }
+    protected override void OnUpgrade() => base.EnergyCost.UpgradeBy(-1);
 }

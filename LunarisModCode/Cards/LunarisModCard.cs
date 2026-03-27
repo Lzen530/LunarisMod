@@ -1,4 +1,4 @@
-﻿using BaseLib.Abstracts;
+using BaseLib.Abstracts;
 using BaseLib.Extensions;
 using BaseLib.Utils;
 using LunarisMod.LunarisModCode.Character;
@@ -27,8 +27,8 @@ public abstract class LunarisModCard(int cost, CardType type, CardRarity rarity,
     public override string BetaPortraitPath => CardModel.MissingPortraitPath;//$"beta/{Id.Entry.ToLowerInvariant()}.png".CardImagePath();
     
     // 현재 위상 가져오기
-    protected int CurrentPhase => Owner.Creature.GetPowerAmount<MoonPhasePower>();
-    protected bool IsCrescent => CurrentPhase == 1;
-    protected bool IsHalf => CurrentPhase == 2;
-    protected bool IsFull => CurrentPhase == 3;
+    public int CurrentPhase => Owner?.Creature?.GetPowerAmount<MoonPhasePower>() ?? 0;
+    public bool IsCrescent => CurrentPhase == 1;
+    public bool IsHalf => CurrentPhase == 2;
+    public bool IsFull => CurrentPhase == 3;
 }

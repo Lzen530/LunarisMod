@@ -1,4 +1,4 @@
-﻿using LunarisMod.LunarisModCode.Cards;
+using LunarisMod.LunarisModCode.Cards;
 using LunarisMod.LunarisModCode.Powers;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -33,6 +33,15 @@ public sealed class PhaseShift : LunarisModCard
         }
 
         await PowerCmd.Apply<MoonPhasePower>(base.Owner.Creature, next, base.Owner.Creature, this, false);
+
+        if (base.Owner.Creature.HasPower<PhaseShiftedThisTurnPower>())
+        {
+            var prev = base.Owner.Creature.GetPower<PhaseShiftedThisTurnPower>();
+            if (prev != null)
+                await PowerCmd.Remove(prev);
+        }
+
+        await PowerCmd.Apply<PhaseShiftedThisTurnPower>(base.Owner.Creature, 1, base.Owner.Creature, this, false);
     }
 
     protected override void OnUpgrade()

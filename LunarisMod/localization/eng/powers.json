@@ -7,5 +7,20 @@
   "LUNARISMOD-MOON_PHASE_POWER.smartDescription": "현재 달의 위상.",
   "LUNARISMOD-MOON_CYCLE_POWER.title": "달의 순환",
   "LUNARISMOD-MOON_CYCLE_POWER.description": "턴마다 초승달/반달/보름달 모드에서 각각 카드를 사용하면 에너지 3 회복.",
-  "LUNARISMOD-MOON_CYCLE_POWER.smartDescription": "턴마다 초승달/반달/보름달 모드에서 각각 카드를 사용하면 에너지 3 회복."
+  "LUNARISMOD-MOON_CYCLE_POWER.smartDescription": "턴마다 초승달/반달/보름달 모드에서 각각 카드를 사용하면 에너지 3 회복.",
+  "LUNARISMOD-LUNARIS_DRAW_NEXT_TURN_POWER.title": "다음 턴 드로우",
+  "LUNARISMOD-LUNARIS_DRAW_NEXT_TURN_POWER.description": "다음 턴 시작 시 카드를 뽑습니다.",
+  "LUNARISMOD-LUNARIS_DRAW_NEXT_TURN_POWER.smartDescription": "다음 턴 시작 시 카드를 뽑습니다.",
+  "LUNARISMOD-PHASE_SHIFTED_THIS_TURN_POWER.title": "위상 전환(이번 턴)",
+  "LUNARISMOD-PHASE_SHIFTED_THIS_TURN_POWER.description": "이번 턴에 위상을 전환했습니다.",
+  "LUNARISMOD-PHASE_SHIFTED_THIS_TURN_POWER.smartDescription": "이번 턴에 위상을 전환했습니다.",
+  "LUNARISMOD-LUNARIS_COVENANT_NEXT_TURN_POWER.title": "루나리스 맹약(다음 턴)",
+  "LUNARISMOD-LUNARIS_COVENANT_NEXT_TURN_POWER.description": "다음 플레이어 턴 시작 시 에너지와 힘·민첩을 얻습니다.",
+  "LUNARISMOD-LUNARIS_COVENANT_NEXT_TURN_POWER.smartDescription": "다음 플레이어 턴 시작 시 에너지와 힘·민첩을 얻습니다.",
+  "LUNARISMOD-LUNARIS_FREE_CARD_ONCE_POWER.title": "셀레나이트 집중",
+  "LUNARISMOD-LUNARIS_FREE_CARD_ONCE_POWER.description": "표시된 카드를 한 번 플레이하면 에너지를 환급합니다.",
+  "LUNARISMOD-LUNARIS_FREE_CARD_ONCE_POWER.smartDescription": "표시된 카드를 한 번 플레이하면 에너지를 환급합니다.",
+  "LUNARISMOD-LUNARIS_THIS_TURN_STR_DEX_POWER.title": "조수의 승천(정산)",
+  "LUNARISMOD-LUNARIS_THIS_TURN_STR_DEX_POWER.description": "다음 턴 시작 시 힘·민첩 보너스를 제거합니다.",
+  "LUNARISMOD-LUNARIS_THIS_TURN_STR_DEX_POWER.smartDescription": "다음 턴 시작 시 힘·민첩 보너스를 제거합니다."
 }

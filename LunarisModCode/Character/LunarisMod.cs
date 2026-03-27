@@ -13,11 +13,11 @@ public class LunarisMod : PlaceholderCharacterModel
 {
     public const string CharacterId = "LUNARISMOD-LUNARIS_MOD";
 
-    public static readonly Color Color = new("ffffff");
+    public static readonly Color Color = new("fefefe");
 
     public override Color NameColor => Color;
     public override CharacterGender Gender => CharacterGender.Neutral;
-    public override int StartingHp => 70;
+    public override int StartingHp => 55;
 
     public override IEnumerable<CardModel> StartingDeck =>
     [
@@ -25,11 +25,11 @@ public class LunarisMod : PlaceholderCharacterModel
         ModelDb.Card<LunarStrike>(),
         ModelDb.Card<LunarStrike>(),
         ModelDb.Card<LunarStrike>(),
-        ModelDb.Card<LunarStrike>(),
         ModelDb.Card<LunarDefend>(),
         ModelDb.Card<LunarDefend>(),
         ModelDb.Card<LunarDefend>(),
         ModelDb.Card<LunarDefend>(),
+        ModelDb.Card<SpreadingLight>(),
         ModelDb.Card<PhaseShift>()
     ];
 

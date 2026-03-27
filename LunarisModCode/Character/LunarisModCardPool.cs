@@ -1,4 +1,4 @@
-﻿using BaseLib.Abstracts;
+using BaseLib.Abstracts;
 using Godot;
 using LunarisMod.LunarisModCode.Cards;
 using MegaCrit.Sts2.Core.Models;
@@ -19,17 +19,49 @@ public class LunarisModCardPool : CustomCardPoolModel
 
     protected override CardModel[] GenerateAllCards() =>
     [
-        ModelDb.Card<PhaseShift>(), //위상 전환
-        ModelDb.Card<MoonCycle>(),  //달의 순환
-        ModelDb.Card<WaningMoonlight>(),    //기우는 달빛
-        ModelDb.Card<DimEcho>(),    //흐릿한 메아리
-        ModelDb.Card<LeftTrace>(),  //남겨진 잔영
-        ModelDb.Card<SpreadingLight>(), //번지는 빛
-        ModelDb.Card<SleepingShadow>(), //잠든 그림자
-        ModelDb.Card<SmallGlow>(),  //작은 잔광
-        ModelDb.Card<FullNight>(),  //가득찬 밤
-        ModelDb.Card<FadingVeil>(), //기운 장막
-        ModelDb.Card<RemainingTrace>(), //남은 흔적
-        ModelDb.Card<FlowingPath>() //흐르는 궤적
+        ModelDb.Card<PhaseShift>(),
+        ModelDb.Card<MoonCycle>(),
+        ModelDb.Card<WaningMoonlight>(),
+        ModelDb.Card<DimEcho>(),
+        ModelDb.Card<LeftTrace>(),
+        ModelDb.Card<SpreadingLight>(),
+        ModelDb.Card<SleepingShadow>(),
+        ModelDb.Card<SmallGlow>(),
+        ModelDb.Card<FullNight>(),
+        ModelDb.Card<FadingVeil>(),
+        ModelDb.Card<RemainingTrace>(),
+        ModelDb.Card<FlowingPath>(),
+        ModelDb.Card<MoonGlimmer>(),
+        ModelDb.Card<LunarShelter>(),
+        ModelDb.Card<TidalPull>(),
+        ModelDb.Card<QuietRipple>(),
+        ModelDb.Card<NightShroud>(),
+        ModelDb.Card<SilverMist>(),
+        ModelDb.Card<EclipseGuard>(),
+        ModelDb.Card<WaxingWill>(),
+        ModelDb.Card<Starfall>(),
+        ModelDb.Card<MoonriseSurge>(),
+        ModelDb.Card<Moonripple>(),
+        ModelDb.Card<DuskVeil>(),
+        ModelDb.Card<GlowWisp>(),
+        ModelDb.Card<TideRest>(),
+        ModelDb.Card<LunarDraft>(),
+        ModelDb.Card<PaleBarrier>(),
+        ModelDb.Card<CraterLight>(),
+        ModelDb.Card<HalfMoonWall>(),
+        ModelDb.Card<NebulaDraw>(),
+        ModelDb.Card<ChillBeam>(),
+        ModelDb.Card<WaningDodge>(),
+        ModelDb.Card<GibbousGuard>(),
+        ModelDb.Card<SurgeTide>(),
+        ModelDb.Card<DuskBarrier>(),
+        ModelDb.Card<ApogeeBurst>(),
+        ModelDb.Card<SeleniteFocus>(),
+        ModelDb.Card<NightTide>(),
+        ModelDb.Card<MoonwardRush>(),
+        ModelDb.Card<LunarisCovenant>(),
+        ModelDb.Card<EclipseCrown>(),
+        ModelDb.Card<StarlitPact>(),
+        ModelDb.Card<TidalAscension>()
     ];
 }

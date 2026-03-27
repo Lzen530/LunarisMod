@@ -13,6 +13,8 @@ public sealed class LunarStrike : LunarisModCard
 {
     public LunarStrike() : base(1, CardType.Attack, CardRarity.Basic, TargetType.AnyEnemy) { }
 
+    protected override HashSet<CardTag> CanonicalTags => [CardTag.Strike];
+
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DamageVar("Damage", 6m, ValueProp.Move)];
 

@@ -13,6 +13,10 @@ public sealed class LunarDefend : LunarisModCard
 {
     public LunarDefend() : base(1, CardType.Skill, CardRarity.Basic, TargetType.Self) { }
 
+    public override bool GainsBlock => true;
+
+    protected override HashSet<CardTag> CanonicalTags => [CardTag.Defend];
+
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new BlockVar("Block", 5m, ValueProp.Move)];
 
